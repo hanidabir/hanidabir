@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Haniyeh 👋
 
-<!--
-**hanidabir/hanidabir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Operations & Technical Project Coordinator
 
-Here are some ideas to get you started:
+I work on websites, hosting environments, and practical workflow automation.
+My experience ranges from Linux server administration and website recovery
+to coordinating technical projects and helping teams deliver reliably.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning operational problems into clear, maintainable solutions.
+
+### Areas I work with
+
+Linux · WordPress · cPanel/WHM · Nginx · Cloudflare · Bash · Python ·
+MySQL · n8n · Django
+
+### Selected work
+
+- Will add them soon
